@@ -64,7 +64,6 @@
 - Section heading and subtitle at the top
 - Four cards aligned in a single row
 - Each card must include:
-
   - An icon
   - Icon background color similar to Figma
   - A title and subtitle
@@ -77,7 +76,6 @@
 
 - An image on the left
 - On the right side:
-
   - Section message
   - Title
   - Description
@@ -105,7 +103,6 @@
 
 - A centered title and subtitle
 - Below the subtitle:
-
   - A simple message
   - A “Get Early Access” button with an icon
 
